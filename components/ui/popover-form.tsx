@@ -42,7 +42,7 @@ function PopoverForm({
         layoutId={`${title}-wrapper`}
         onClick={() => setOpen(true)}
         style={{ borderRadius: 8 }}
-        className="flex h-9 items-center border bg-white px-3 text-sm font-medium outline-none dark:bg-[#121212]"
+        className="flex h-9 items-center border bg-white px-3 text-sm font-medium outline-hidden dark:bg-[#121212]"
       >
         <motion.span layoutId={`${title}-title`}>{title}</motion.span>
       </motion.button>
@@ -50,13 +50,13 @@ function PopoverForm({
         {open && (
           <motion.div
             layoutId={`${title}-wrapper`}
-            className="absolute overflow-hidden bg-muted p-1 shadow-[0_0_0_1px_rgba(0,0,0,0.08),0px_1px_2px_rgba(0,0,0,0.04)] outline-none"
+            className="absolute overflow-hidden bg-muted p-1 shadow-[0_0_0_1px_rgba(0,0,0,0.08),0px_1px_2px_rgba(0,0,0,0.04)] outline-hidden"
             ref={ref}
             style={{ borderRadius: 10, width, height }}
           >
             <motion.span
               aria-hidden
-              className="absolute left-4 top-[17px] text-sm text-muted-foreground data-[success]:text-transparent"
+              className="absolute left-4 top-[17px] text-sm text-muted-foreground data-success:text-transparent"
               layoutId={`${title}-title`}
               data-success={showSuccess}
             >
@@ -67,7 +67,7 @@ function PopoverForm({
               <div className="absolute -top-[5px] left-1/2 z-20 flex h-[26px] w-[12px] -translate-x-1/2 transform items-center justify-center">
                 <button
                   onClick={() => setOpen(false)}
-                  className="absolute z-10 -mt-1 flex h-[6px] w-[10px] items-center justify-center rounded-full text-muted-foreground hover:text-foreground focus:outline-none"
+                  className="absolute z-10 -mt-1 flex h-[6px] w-[10px] items-center justify-center rounded-full text-muted-foreground hover:text-foreground focus:outline-hidden"
                   aria-label="Close"
                 >
                   <ChevronUp className="text-muted-foreground/80" />
@@ -120,7 +120,7 @@ export function PopoverFormButton({
     <button
       type="submit"
       className={cn(
-        "w-26 ml-auto flex h-6 items-center justify-center overflow-hidden rounded-md bg-gradient-to-b from-primary/90 to-primary px-3 text-xs font-semibold text-primary-foreground shadow-[0_0_1px_1px_rgba(255,255,255,0.08)_inset,0_1px_1.5px_0_rgba(0,0,0,0.32),0_0_0_0.5px_#1a94ff]",
+        "w-26 ml-auto flex h-6 items-center justify-center overflow-hidden rounded-md bg-linear-to-b from-primary/90 to-primary px-3 text-xs font-semibold text-primary-foreground shadow-[0_0_1px_1px_rgba(255,255,255,0.08)_inset,0_1px_1.5px_0_rgba(0,0,0,0.32),0_0_0_0.5px_#1a94ff]",
         className,
       )}
     >

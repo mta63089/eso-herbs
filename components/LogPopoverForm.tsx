@@ -65,7 +65,7 @@ function LogPopoverForm() {
                 placeholder="Feedback"
                 value={feedback}
                 onChange={(e) => setFeedback(e.target.value)}
-                className="h-32 w-full resize-none rounded-t-lg p-3 text-sm outline-none"
+                className="h-32 w-full resize-none rounded-t-lg p-3 text-sm outline-hidden"
                 required
               />
             </div>

@@ -10,7 +10,7 @@ const TextureCardStyled = React.forwardRef<
     ref={ref}
     className={cn(
       "rounded-[24px] border border-white/60 dark:border-stone-950/60",
-      "bg-gradient-to-b from-neutral-100 to-white/70 dark:from-neutral-800 dark:to-neutral-900",
+      "bg-linear-to-b from-neutral-100 to-white/70 dark:from-neutral-800 dark:to-neutral-900",
       className,
     )}
     {...props}
@@ -48,7 +48,7 @@ const TextureCard = React.forwardRef<
       <div className="rounded-[calc(var(--radius)-1px)] border border-black/10 dark:border-neutral-900/80">
         <div className="rounded-[calc(var(--radius)-2px)] border border-white/50 dark:border-neutral-950">
           <div className="rounded-[calc(var(--radius)-3px)] border border-neutral-950/20 dark:border-neutral-900/70">
-            <div className="w-full rounded-[calc(var(--radius)-4px)] border border-white/50 bg-gradient-to-b from-card/70 to-secondary/50 text-neutral-500 dark:border-neutral-700/50">
+            <div className="w-full rounded-[calc(var(--radius)-4px)] border border-white/50 bg-linear-to-b from-card/70 to-secondary/50 text-neutral-500 dark:border-neutral-700/50">
               {children}
             </div>
           </div>
