@@ -2,20 +2,76 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: 156.2 100% 95%;
+    --foreground: 156.2 5% 0%;
+    --card: 156.2 50% 90%;
+    --card-foreground: 156.2 5% 10%;
+    --popover: 156.2 100% 95%;
+    --popover-foreground: 156.2 100% 0%;
+    --primary: 156.2 71.6% 66.9%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 156.2 30% 70%;
+    --secondary-foreground: 0 0% 0%;
+    --muted: 118.19999999999999 30% 85%;
+    --muted-foreground: 156.2 5% 35%;
+    --accent: 118.19999999999999 30% 80%;
+    --accent-foreground: 156.2 5% 10%;
+    --destructive: 0 100% 30%;
+    --destructive-foreground: 156.2 5% 90%;
+    --border: 156.2 30% 50%;
+    --input: 156.2 30% 18%;
+    --ring: 156.2 71.6% 66.9%;
+    --radius: 0.5rem;
+    --chart-1: 70 60% 42%;
+    --chart-2: 220 60% 42%;
+    --chart-3: 280 60% 42%;
+    --chart-4: 40 60% 42%;
+    --chart-5: 100 60% 42%;
+  }
+
+  .dark {
+    --background: 156.2 50% 5%;
+    --foreground: 156.2 5% 90%;
+    --card: 156.2 50% 0%;
+    --card-foreground: 156.2 5% 90%;
+    --popover: 156.2 50% 5%;
+    --popover-foreground: 156.2 5% 90%;
+    --primary: 156.2 71.6% 66.9%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 156.2 30% 10%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 118.19999999999999 30% 15%;
+    --muted-foreground: 156.2 5% 60%;
+    --accent: 118.19999999999999 30% 15%;
+    --accent-foreground: 156.2 5% 90%;
+    --destructive: 0 100% 30%;
+    --destructive-foreground: 156.2 5% 90%;
+    --border: 156.2 30% 18%;
+    --input: 156.2 30% 18%;
+    --ring: 156.2 71.6% 66.9%;
+    --radius: 0.5rem;
+    --chart-1: 70 60% 42%;
+    --chart-2: 220 60% 42%;
+    --chart-3: 280 60% 42%;
+    --chart-4: 40 60% 42%;
+    --chart-5: 100 60% 42%;
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    font-synthesis-weight: none;
+    text-rendering: optimizeLegibility;
+    @apply bg-background text-foreground;
+  }
+
+  .text-edge-outline {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  }
 }
